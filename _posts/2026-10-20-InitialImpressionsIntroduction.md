@@ -14,11 +14,11 @@ The [first post](https://almost-all-dgs.net/2026/10/20/InitialImpressionsPersona
 
 Before we can appreciate what ideas are new in the preprint, we need to understand the context of previous work. This is the goal of the [second post](https://almost-all-dgs.net/2026/10/20/InitialImpressionsLiterature.html). I will also use this opportunity to tell a cohesive story with a few outlines of key proofs ideas in the literature. This may be of independent interest, as a similar review of the subject is not previously available. 
 
-The final post will discuss what aspects in the new preprint I found surprising and which less so.  Let me emphasize that I have not yet completely digested the manuscript. Thus, the accuracy or completeness of the initial discussion is not guaranteed. We will hopefully gain a better understanding in the future.
+The final post will discuss some of the main new ideas in the preprint.  Let me emphasize that I have not yet completely digested the manuscript. Thus, the accuracy or completeness of the initial discussion is not guaranteed. We will hopefully gain a better understanding in the future.
 Also, this is my personal take. I can not speak for other members of the work group.  
 
 
 **Table of contents.** 
 1. [Initial impressions I - Personal experiences](https://almost-all-dgs.net/2026/10/20/InitialImpressionsPersonal.html)
 2. [Initial impressions II - Previous work](https://almost-all-dgs.net/2026/10/20/InitialImpressionsLiterature.html)
-3. Initial impressions III - New ideas (TBA)
+3. [Initial impressions III - New ideas](https://almost-all-dgs.net/2026/12/01/InitialImpressionsNewIdeas.html) 
