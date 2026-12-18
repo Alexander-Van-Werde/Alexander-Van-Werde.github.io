@@ -4,6 +4,8 @@ title: "Almost no spectral determination obstructions"
 author: ziqing
 ---
 
+**Author:** {{ site.data.authors[page.author].name }}
+
 The goal of this post is to show heuristically that there are no obstructions for spectral determination except potentially at a finite region of $${\rm Spec}\ \mathbb{Z}[x]$$.
 
 **Warning**: Some mild assumptions might be dropped from statements in this post, hence these statements might be slightly incorrect by themselves, and many proofs of the statements in this post are omitted. All graphs are labeled.
