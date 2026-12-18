@@ -48,9 +48,9 @@ The ideals of a local chain ring are just powers of its maximal ideal. For a loc
 
 The arguments above work the same if we swap $$\phi$$ for $$\psi$$. Hence, we have the following result.
 
-**Thm.** If either $$V(\phi)$$ or $$V(\psi)$$ is regular at $$m$$, then $$|{\rm SA}_m| = 1$$.
+**Thm.** If either $$V(\phi)$$ or $$V(\psi)$$ is regular at $$m$$, then $$\lvert{\rm SA}_m\rvert = 1$$.
 
-Therefore, if $$|{\rm SA}_m| > 1$$, then both $$V(\phi)$$ and $$V(\psi)$$ have singularities at $$m$$. Let $$\phi'$$ and $$\psi'$$ be the derivatives of $$\phi$$ and $$\psi$$. Then, any point $$m$$ with $$|{\rm SA}_m| > 1$$ must be in the quadruple intersection of $$V(\phi), V(\phi'), V(\psi), V(\psi')$$.
+Therefore, if $$\lvert{\rm SA}_m\rvert > 1$$, then both $$V(\phi)$$ and $$V(\psi)$$ have singularities at $$m$$. Let $$\phi'$$ and $$\psi'$$ be the derivatives of $$\phi$$ and $$\psi$$. Then, any point $$m$$ with $$\lvert{\rm SA}_m\rvert > 1$$ must be in the quadruple intersection of $$V(\phi), V(\phi'), V(\psi), V(\psi')$$.
 
 **Thm.** $${\rm SA} = \prod_m {\rm SA}_m$$, where $$m$$ runs over quadruple points.
 
@@ -72,4 +72,4 @@ This heuristic can be rephrased as: there are no obstructions to spectral determ
 
 ## Small maximal ideals
 
-When $$q$$ is small, $$|{\rm SA}_m| > 1$$ can happen, hence considering only $${\rm SA}$$ is not enough to prove $$|{\cal G}| = 1$$. In this case, we need to analyze those "graphical self-annihilating ideals" come from $${\cal G} \hookrightarrow {\rm SA} \to {\rm SA}_m$$. This will be the topic in the next post.
+When $$q$$ is small, $$\lvert{\rm SA}_m\rvert > 1$$ can happen, hence considering only $${\rm SA}$$ is not enough to prove $$\lvert{\cal G}\rvert = 1$$. In this case, we need to analyze those "graphical self-annihilating ideals" come from $${\cal G} \hookrightarrow {\rm SA} \to {\rm SA}_m$$. This will be the topic in the next post.
